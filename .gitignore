@@ -1,0 +1,13 @@
+# Bytecode gerado pela compilação
+out/
+*.class
+
+# Dados gerados ao executar (banco SQLite e arquivos CSV)
+dados/
+
+# Arquivos do sistema e de IDEs
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
